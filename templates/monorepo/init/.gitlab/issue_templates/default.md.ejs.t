@@ -1,18 +1,51 @@
 ---
 to: ./<%= monorepoName %>/.gitlab/issue_templates/default.md
 ---
-**Issue Description:**
 
-<TBD / N/A>
+**Dependencies:**
+
+N/A
+
+**Description:**
+
+N/A
+
+<details>
+<summary>Details</summary>
+
+N/A
+
+</details>
 
 **Solution:**
 
-<TBD / N/A>
+N/A
 
-**Acceptance Conditions:**
+<details>
+<summary>Details</summary>
 
-<TBD / N/A>
+N/A
+
+</details>
+
+**Manual Verification:**
+
+N/A
+
+<details>
+<summary>Details</summary>
+
+N/A
+
+</details>
 
 **Required Unit Tests:**
 
-<TBD / N/A>
+N/A
+
+<details>
+<summary>Details</summary>
+
+N/A
+
+</details>
